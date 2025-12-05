@@ -97,20 +97,24 @@ namespace WPFProject_Plesko_ISP_231
                 else if ((SpacesListChars[0] == "X" && SpacesListChars[3] == "X" && SpacesListChars[6] == "X") || (SpacesListChars[1] == "X" && SpacesListChars[4] == "X" && SpacesListChars[7] == "X") || (SpacesListChars[2] == "X" && SpacesListChars[5] == "X" && SpacesListChars[8] == "X") || (SpacesListChars[0] == "X" && SpacesListChars[4] == "X" && SpacesListChars[8] == "X") || (SpacesListChars[6] == "X" && SpacesListChars[4] == "X" && SpacesListChars[2] == "X"))
                 {
                     Game.Text = "Вы победили!";
-                    MessageBox.Show("Поздравляю с победой! Проект был выполнен Плеско Данилом, ИСП-231","Победа!", MessageBoxButton.OK, MessageBoxImage.Information);
+                    MessageBox.Show("Поздравляю с победой! Проект был выполнен Плеско Данилом, ИСП-231", "Победа!", MessageBoxButton.OK, MessageBoxImage.Information);
                     TakenPlace = true;
                 }
                 else if ((SpacesListChars[0] == "O" && SpacesListChars[3] == "O" && SpacesListChars[6] == "O") || (SpacesListChars[1] == "O" && SpacesListChars[4] == "O" && SpacesListChars[7] == "O") || (SpacesListChars[2] == "O" && SpacesListChars[5] == "O" && SpacesListChars[8] == "O") || (SpacesListChars[0] == "O" && SpacesListChars[4] == "O" && SpacesListChars[8] == "O") || (SpacesListChars[6] == "O" && SpacesListChars[4] == "O" && SpacesListChars[2] == "O"))
                 {
                     Game.Text = "Вы проиграли!";
                     MessageBox.Show("Удачи в следующий раз! Проект был выполнен Плеско Данилом, ИСП-231", "Поражение!", MessageBoxButton.OK, MessageBoxImage.Information);
-                    TakenPlace= true;
+                    TakenPlace = true;
+                }
+                else if (SpacesList.Contains(false)!=true)
+                {
+                    MessageBox.Show("Ничья. Проект был выполнен Плеско Данилом, ИСП-231","Ничья",MessageBoxButton.OK,MessageBoxImage.Information);
                 }
                 else
                 {
                     Random random = new Random();
                     bool pickedfree = false;
-                    while (!pickedfree)
+                    while (!pickedfree || SpacesList.Contains(false) != true)
                     {
                         int randomNumber = random.Next(0, 9);
                         if (SpacesListChars[randomNumber] == "0") {
@@ -196,7 +200,7 @@ namespace WPFProject_Plesko_ISP_231
             else
             {
                 SpacesList[1] = true;
-                P1.Content = "X";
+                P2.Content = "X";
                 SpacesListChars[1] = "X";
                 TakePlace();
             }
@@ -211,7 +215,7 @@ namespace WPFProject_Plesko_ISP_231
             else
             {
                 SpacesList[2] = true;
-                P1.Content = "X";
+                P3.Content = "X";
                 SpacesListChars[2] = "X";
                 TakePlace();
             }
@@ -226,7 +230,7 @@ namespace WPFProject_Plesko_ISP_231
             else
             {
                 SpacesList[3] = true;
-                P1.Content = "X";
+                P4.Content = "X";
                 SpacesListChars[3] = "X";
                 TakePlace();
             }
@@ -241,7 +245,7 @@ namespace WPFProject_Plesko_ISP_231
             else
             {
                 SpacesList[4] = true;
-                P1.Content = "X";
+                P5.Content = "X";
                 SpacesListChars[4] = "X";
                 TakePlace();
             }
@@ -256,7 +260,7 @@ namespace WPFProject_Plesko_ISP_231
             else
             {
                 SpacesList[5] = true;
-                P1.Content = "X";
+                P6.Content = "X";
                 SpacesListChars[5] = "X";
                 TakePlace();
             }
@@ -271,7 +275,7 @@ namespace WPFProject_Plesko_ISP_231
             else
             {
                 SpacesList[6] = true;
-                P1.Content = "X";
+                P7.Content = "X";
                 SpacesListChars[6] = "X";
                 TakePlace();
             }
@@ -286,7 +290,7 @@ namespace WPFProject_Plesko_ISP_231
             else
             {
                 SpacesList[7] = true;
-                P1.Content = "X";
+                P8.Content = "X";
                 SpacesListChars[7] = "X";
                 TakePlace();
             }
@@ -301,7 +305,7 @@ namespace WPFProject_Plesko_ISP_231
             else
             {
                 SpacesList[8] = true;
-                P1.Content = "X";
+                P9.Content = "X";
                 SpacesListChars[8] = "X";
                 TakePlace();
             }
