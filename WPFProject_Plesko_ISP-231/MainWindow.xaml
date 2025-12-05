@@ -1,0 +1,46 @@
+﻿<Window x:Class="WPFProject_Plesko_ISP_231.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WPFProject_Plesko_ISP_231"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="700" Width="500">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="150"/>
+            <RowDefinition Height="100"/>
+            <RowDefinition Height="10"/>
+            <RowDefinition Height="100"/>
+            <RowDefinition Height="10"/>
+            <RowDefinition Height="100"/>
+            <RowDefinition Height="10"/>
+            <RowDefinition Height="100"/>
+            <RowDefinition Height="10"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="100"/>
+            <ColumnDefinition Width="100"/>
+            <ColumnDefinition Width="100"/>
+            <ColumnDefinition Width="100"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="100"/>
+        </Grid.ColumnDefinitions>
+
+        <Label Content="Крестики-Нолики" Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="6" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="48" FontWeight="Bold"/>
+        <TextBlock x:Name="Turn" Text="Ваш ход" Grid.Row="1" Grid.ColumnSpan="6" Grid.Column="0" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="36" FontWeight="Bold" Foreground="GreenYellow"/>
+        <Button x:Name="P1" Grid.Row="3" Grid.Column="1" Width="90" Height="90" BorderBrush="#FF979797" Background="#FFF3F3F3" Click="P1_Click"/>
+        <Button x:Name="P2" Grid.Row="5" Grid.Column="1" Width="90" Height="90" BorderBrush="#FF979797" Background="#FFF3F3F3" Click="P2_Click"/>
+        <Button x:Name="P3" Grid.Row="7" Grid.Column="1" Width="90" Height="90" BorderBrush="#FF979797" Background="#FFF3F3F3" Click="P3_Click"/>
+        <Button x:Name="P4" Grid.Row="3" Grid.Column="2" Width="90" Height="90" BorderBrush="#FF979797" Background="#FFF3F3F3" Click="P4_Click"/>
+        <Button x:Name="P5" Grid.Row="5" Grid.Column="2" Width="90" Height="90" BorderBrush="#FF979797" Background="#FFF3F3F3" Click="P5_Click"/>
+        <Button x:Name="P6" Grid.Row="7" Grid.Column="2" Width="90" Height="90" BorderBrush="#FF979797" Background="#FFF3F3F3" Click="P6_Click"/>
+        <Button x:Name="P7" Grid.Row="3" Grid.Column="3" Width="90" Height="90" BorderBrush="#FF979797" Background="#FFF3F3F3" Click="P7_Click"/>
+        <Button x:Name="P8" Grid.Row="5" Grid.Column="3" Width="90" Height="90" BorderBrush="#FF979797" Background="#FFF3F3F3" Click="P8_Click"/>
+        <Button x:Name="P9" Grid.Row="7" Grid.Column="3" Width="90" Height="90" BorderBrush="#FF979797" Background="#FFF3F3F3" Click="P9_Click"/>
+
+        <TextBlock x:Name="Game" Text="Игра в процессе" Grid.Row="10" Grid.Column="0" Grid.ColumnSpan="6" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="36" FontWeight="Bold"/>
+
+    </Grid>
+</Window>
